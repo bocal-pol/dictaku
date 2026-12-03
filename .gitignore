@@ -35,7 +35,8 @@ Thumbs.db
 Desktop.ini
 
 # ── Claude Code (mémoire et travail interne — non public)
-.claude/
+.claude/*
+!.claude/pr-checks.json
 *.patch
 
 # ── Rapports et analyses d'agents (travail interne)
