@@ -1,0 +1,4 @@
+{
+  "checks": [],
+  "reason": "Application Tauri (Rust) : rustfmt et les bibliothèques système de clippy sont absents de ce poste. Lint et tests tournent dans la CI du dépôt (ci.yml)."
+}
