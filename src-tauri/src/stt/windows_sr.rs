@@ -97,7 +97,7 @@ where
     };
     use windows::Win32::System::Com::{CoInitializeEx, COINIT_APARTMENTTHREADED};
     use windows::Win32::UI::WindowsAndMessaging::{
-        DispatchMessageW, GetMessageW, MSG, TranslateMessage,
+        DispatchMessageW, MSG, TranslateMessage,
     };
 
     // WinRT SpeechRecognizer envoie ses callbacks via un STA message loop.
